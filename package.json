@@ -1,0 +1,35 @@
+{
+  "name": "spotify-mcp",
+  "version": "1.0.0",
+  "description": "An MCP server that lets you control Spotify playback from any MCP-compatible client (Claude Code, Claude Desktop, Cursor, VS Code).",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "auth": "tsx src/auth.ts"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "spotify",
+    "claude",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@spotify/web-api-ts-sdk": "^1.2.0",
+    "dotenv": "^17.4.2",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.8.0",
+    "express": "^5.2.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.22.1",
+    "typescript": "^6.0.3"
+  }
+}
